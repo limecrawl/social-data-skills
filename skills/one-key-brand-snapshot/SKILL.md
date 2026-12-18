@@ -5,6 +5,8 @@ description: "Your agent can now read TikTok, Instagram, YouTube, Reddit and X w
 
 # Your agent can now read TikTok, Instagram, YouTube, Reddit and X with one key
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** A one-page snapshot of any brand or creator across 5 platforms in one prompt: audience size per platform, engagement and the best recent post on X, and what Reddit said about them this week.
 
 **For:** Agent builders and developers trying Limecrawl for the first time. **Data:** public TikTok, Instagram, YouTube, X and Reddit. **Cost:** about 7 credits a run; failed calls cost nothing.

@@ -5,6 +5,8 @@ description: "Repurpose one YouTube video into a week of shorts and posts, from 
 
 # Repurpose one YouTube video into a week of shorts and posts
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** 5 timestamped clip picks with hooks and captions for TikTok, Reels and Shorts, plus an X thread and a LinkedIn post, chosen with the moments viewers mention in comments.
 
 **For:** YouTubers, podcasters, coaches and B2B founders with long-form content. **Data:** public YouTube and TikTok. **Cost:** about 5 credits a run; failed calls cost nothing.

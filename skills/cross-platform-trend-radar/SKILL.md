@@ -5,6 +5,8 @@ description: "This week's trend radar for your niche (TikTok, Reels, YouTube, Re
 
 # This week's trend radar for your niche (TikTok, Reels, YouTube, Reddit)
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** A short list of topics, formats and sounds rising in your niche this week, with the evidence from each platform and an 'act by' urgency.
 
 **For:** Social media managers, trend-jacking brand accounts, creators who post daily. **Data:** public TikTok, Instagram, YouTube and Reddit. **Cost:** about 5 credits a run; failed calls cost nothing.

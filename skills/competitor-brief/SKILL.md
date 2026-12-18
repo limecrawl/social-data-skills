@@ -5,6 +5,8 @@ description: "Competitor content brief in one prompt, from public X, TikTok, Ins
 
 # Competitor content brief in one prompt
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** One brief per competitor: reach per platform, posting cadence, engagement, top 3 posts, where their link-in-bio sends traffic, and whether they run Meta ads, with 3 openings to exploit.
 
 **For:** Agencies pitching a client, brand marketers, founders sizing up a rival. **Data:** public X, TikTok, Instagram, YouTube, link-in-bio pages and Meta Ad Library. **Cost:** about 8 credits per competitor; failed calls cost nothing.

@@ -5,6 +5,8 @@ description: "Vet a TikTok creator before you pay them, from public TikTok data.
 
 # Vet a TikTok creator before you pay them
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** A red/amber/green scorecard covering views per follower, engagement, consistency, comment quality, follower sample and audience country, with a 0-100 score and a verdict.
 
 **For:** Brands, influencer marketing agencies, social media managers booking creators. **Data:** public TikTok. **Cost:** about 11 credits a run; failed calls cost nothing.

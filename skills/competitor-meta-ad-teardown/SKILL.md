@@ -5,6 +5,8 @@ description: "Competitor Meta ad teardown: angles, hooks, offers and the ads tha
 
 # Competitor Meta ad teardown: angles, hooks, offers and the ads that keep running
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** A one-page teardown of a competitor's live Meta ads ranked by how long each has run, with the angle, hook, offer and CTA of each, and the 3 concepts most worth testing against it.
 
 **For:** DTC founders, media buyers, creative strategists. **Data:** public Meta Ad Library. **Cost:** about 14 credits a run; failed calls cost nothing.

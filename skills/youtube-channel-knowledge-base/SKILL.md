@@ -5,6 +5,8 @@ description: "Turn a YouTube channel into a searchable markdown knowledge base (
 
 # Turn a YouTube channel into a searchable markdown knowledge base (reusable script)
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** A script that pulls every new video's transcript from a YouTube channel into one markdown file per video plus a JSONL index, skipping videos it already has, ready for Claude, Obsidian or a vector store.
 
 **For:** Developers building RAG apps, Obsidian users, course and content researchers. **Data:** public YouTube. **Cost:** about 50 credits, then about 3 a day; failed calls cost nothing.

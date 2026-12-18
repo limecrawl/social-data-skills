@@ -5,6 +5,8 @@ description: "Validate a product idea from Reddit pain points, from public Reddi
 
 # Validate a product idea from Reddit pain points
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** A ranked markdown report of the problems people in your niche complain about, with verbatim quotes, permalinks and willingness-to-pay signals, plus a go/no-go verdict on your idea.
 
 **For:** Indie hackers and founders choosing what to build next. **Data:** public Reddit. **Cost:** about 35 credits a run; failed calls cost nothing.

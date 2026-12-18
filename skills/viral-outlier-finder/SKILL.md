@@ -5,6 +5,8 @@ description: "Find viral outliers in any niche (10x the creator's own median), f
 
 # Find viral outliers in any niche (10x the creator's own median)
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** A ranked table of posts that got at least 10x their creator's own median views over the days you choose, from small accounts, each with its hook, format and angle in one line, plus the 3 patterns that repeat.
 
 **For:** Short-form creators, social media managers, UGC and content agencies. **Data:** public TikTok, Instagram and YouTube. **Cost:** about 30 credits a run; failed calls cost nothing.

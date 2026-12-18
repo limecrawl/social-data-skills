@@ -5,6 +5,8 @@ description: "Build an influencer shortlist in 11 minutes: median views per foll
 
 # Build an influencer shortlist in 11 minutes: median views per follower
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** A ranked shortlist of 15 creators in your niche with followers, median views, median views / followers (real reach), posting cadence and, for the top 5 on TikTok, where their followers are.
 
 **For:** Brands and agencies sourcing creators; n8n and automation builders. **Data:** public TikTok and Instagram. **Cost:** about 45 credits a run; failed calls cost nothing.

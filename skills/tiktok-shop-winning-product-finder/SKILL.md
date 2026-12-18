@@ -5,6 +5,8 @@ description: "TikTok Shop winning-product finder for a niche, from public TikTok
 
 # TikTok Shop winning-product finder for a niche
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** A shortlist of 10 TikTok Shop products in a niche scored on demand signals (units sold, rating, reviews, price headroom), with the main buyer complaints for the top 3.
 
 **For:** Dropshippers, TikTok Shop sellers, DTC founders scouting a new SKU. **Data:** public TikTok. **Cost:** about 20 credits a run; failed calls cost nothing.

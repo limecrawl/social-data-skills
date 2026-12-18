@@ -5,6 +5,8 @@ description: "Daily brand-mention and crisis radar, from public Reddit, Threads,
 
 # Daily brand-mention and crisis radar
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** A daily triage of new mentions of your brand across Reddit, Threads, Bluesky, TikTok, YouTube and the news with a green/amber/red crisis level and suggested responses.
 
 **For:** PR and brand teams, community managers, founders. **Data:** public Reddit, Threads, Bluesky, TikTok, YouTube and web search. **Cost:** about 15 credits a day; failed calls cost nothing.

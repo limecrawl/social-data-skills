@@ -5,6 +5,8 @@ description: "Voice-of-customer language bank from reviews, comments and Reddit,
 
 # Voice-of-customer language bank from reviews, comments and Reddit
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** A bank of verbatim customer phrases grouped into pains, desires, objections and outcomes, with ready hooks built only from real words.
 
 **For:** Copywriters, DTC founders, media buyers writing ad and landing-page copy. **Data:** public Reddit, TikTok and YouTube. **Cost:** about 17 credits a run; failed calls cost nothing.

@@ -1,3 +1,16 @@
+<p align="center">
+  <a href="https://limecrawl.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/limecrawl-logo-on-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/limecrawl-logo.svg">
+      <img alt="Limecrawl" src="assets/limecrawl-logo.svg" width="320">
+    </picture>
+  </a>
+</p>
+
+<p align="center"><strong>Public data, minus the scraping.</strong><br>
+No card needed · Failed calls cost nothing · <a href="https://limecrawl.com">limecrawl.com</a></p>
+
 # Social data skills for AI agents
 
 Agent skills that research TikTok, Instagram, YouTube, Reddit, X, Threads, Bluesky and the Meta Ad Library with
@@ -52,3 +65,7 @@ individuals.
 ## License
 
 MIT
+
+---
+
+<p align="center"><a href="https://limecrawl.com"><strong>Limecrawl</strong></a> · Public data, minus the scraping.</p>

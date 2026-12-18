@@ -5,6 +5,8 @@ description: "Daily niche digest from Reddit, YouTube and Bluesky (scheduled job
 
 # Daily niche digest from Reddit, YouTube and Bluesky (scheduled job)
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** A scheduled job that each morning writes digests/<date>.md: the top Reddit threads, new YouTube videos (summarized from transcripts) and Bluesky posts about your topic, de-duplicated against previous days.
 
 **For:** Builders who follow a fast-moving niche (AI agents, local LLMs, indie SaaS) and want one morning read. **Data:** public Reddit, YouTube and Bluesky. **Cost:** about 13 credits a day; failed calls cost nothing.

@@ -5,6 +5,8 @@ description: "Research a prospect's public posts before you write to them, from 
 
 # Research a prospect's public posts before you write to them
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** For each prospect: what they posted about in the last weeks, their recurring themes, one specific post to reference, and a 2-sentence personal opening line.
 
 **For:** Founders, sales and partnership people, agencies doing outreach. **Data:** public X, YouTube, TikTok, Instagram and link-in-bio pages. **Cost:** about 4 credits per prospect; failed calls cost nothing.

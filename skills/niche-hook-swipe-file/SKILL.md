@@ -5,6 +5,8 @@ description: "Build a hook swipe file from the last 30 days' top videos in your 
 
 # Build a hook swipe file from the last 30 days' top videos in your niche
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** The real spoken opening lines of the 15 most-viewed videos in your niche from the last 30 days, tagged by hook type, plus 10 fill-in-the-blank templates.
 
 **For:** Creators, scriptwriters, UGC creators, short-form editors. **Data:** public TikTok. **Cost:** about 17 credits a run; failed calls cost nothing.

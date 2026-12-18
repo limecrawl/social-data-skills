@@ -5,6 +5,8 @@ description: "Collect and triage feedback from your launch posts across Reddit, 
 
 # Collect and triage feedback from your launch posts across Reddit, X and Bluesky
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** A triaged feedback board in markdown and CSV: bugs, feature requests, objections, praise for testimonials and unanswered questions, each linked to the comment, with draft replies for the unanswered ones.
 
 **For:** Indie hackers and founders the day after a launch. **Data:** public Reddit, X and Bluesky. **Cost:** about 20 credits a run; failed calls cost nothing.

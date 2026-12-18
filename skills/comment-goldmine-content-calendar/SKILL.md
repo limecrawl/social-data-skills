@@ -5,6 +5,8 @@ description: "Turn your competitors' comment sections into a 2-week content cale
 
 # Turn your competitors' comment sections into a 2-week content calendar
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** The questions, requests and objections viewers keep leaving under a competitor's best videos, grouped and counted, each turned into a scheduled video idea.
 
 **For:** YouTubers, TikTokers, educators and SaaS/brand social teams. **Data:** public YouTube and TikTok. **Cost:** about 14 credits a run; failed calls cost nothing.

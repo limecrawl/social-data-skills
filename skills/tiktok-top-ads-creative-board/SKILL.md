@@ -5,6 +5,8 @@ description: "TikTok top-ads creative board for your product, from public TikTok
 
 # TikTok top-ads creative board for your product
 
+*Powered by [Limecrawl](https://limecrawl.com): public data, minus the scraping.*
+
 **What you get:** A ranked inspiration board of the best-performing TikTok ads in your markets for products like yours, with a breakdown of hook, format and why it works, ready to brief creators.
 
 **For:** Creative strategists, UGC producers, media buyers running TikTok. **Data:** public TikTok. **Cost:** about 4 credits a run; failed calls cost nothing.
