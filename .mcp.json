@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "limecrawl": {
+      "type": "http",
+      "url": "https://api.limecrawl.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "limecrawl",
+  "displayName": "Limecrawl",
+  "version": "1.0.0",
+  "description": "Social data skills for TikTok, Instagram, YouTube, Reddit, X and the Meta Ad Library: viral outliers, ad teardowns, creator vetting and more, with public data from the Limecrawl API.",
+  "author": {
+    "name": "Limecrawl",
+    "email": "hello@limecrawl.com",
+    "url": "https://limecrawl.com"
+  },
+  "homepage": "https://limecrawl.com/mcp",
+  "repository": "https://github.com/limecrawl/social-data-skills",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://limecrawl.com/privacy",
+  "keywords": [
+    "social-media",
+    "tiktok",
+    "instagram",
+    "youtube",
+    "reddit",
+    "ad-library",
+    "influencers",
+    "trends"
+  ]
+}

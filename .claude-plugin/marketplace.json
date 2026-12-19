@@ -1,0 +1,18 @@
+{
+  "name": "limecrawl",
+  "owner": {
+    "name": "Limecrawl",
+    "email": "hello@limecrawl.com"
+  },
+  "metadata": {
+    "description": "Limecrawl's Claude plugin: social data skills and the hosted MCP server.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "limecrawl",
+      "source": "./",
+      "description": "Social data skills and the Limecrawl MCP server for public TikTok, Instagram, YouTube, Reddit, X and Meta Ad Library data."
+    }
+  ]
+}

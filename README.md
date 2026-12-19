@@ -23,13 +23,19 @@ it asks what it needs, calls the [Limecrawl](https://limecrawl.com) API, and end
 npx skills add limecrawl/social-data-skills
 ```
 
+In Claude Code, as a plugin (the skills and the MCP server together):
+
+```text
+/plugin install limecrawl --marketplace limecrawl/social-data-skills
+```
+
 Or copy a folder from `skills/` into your agent's skills directory.
 
 ## Connect
 
 - **MCP (recommended):** add `https://api.limecrawl.com/mcp` as a remote MCP server and sign in (OAuth).
   Claude Code: `claude mcp add --transport http limecrawl https://api.limecrawl.com/mcp`
-- **API key:** set `LIMECRAWL_API_KEY`. New accounts get 100 free credits, no card: https://limecrawl.com
+- **API key:** send it in the `x-api-key` header. New accounts get 100 free credits, no card: https://limecrawl.com
 
 Most calls cost one credit. Failed calls cost nothing.
 
