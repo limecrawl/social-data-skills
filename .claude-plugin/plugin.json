@@ -13,6 +13,9 @@
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://limecrawl.com/privacy",
+  "termsOfServiceUrl": "https://limecrawl.com/terms",
+  "supportUrl": "https://limecrawl.com/contact",
+  "documentationUrl": "https://limecrawl.com/documentation",
   "keywords": [
     "social-media",
     "tiktok",
