@@ -10,7 +10,7 @@
   },
   "plugins": [
     {
-      "name": "limecrawl",
+      "name": "limecrawl-social-data",
       "source": "./",
       "description": "Social data skills and the Limecrawl MCP server for public TikTok, Instagram, YouTube, Reddit, X and Meta Ad Library data."
     }

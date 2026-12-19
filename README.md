@@ -26,7 +26,7 @@ npx skills add limecrawl/social-data-skills
 In Claude Code, as a plugin (the skills and the MCP server together):
 
 ```text
-/plugin install limecrawl --marketplace limecrawl/social-data-skills
+/plugin install limecrawl-social-data --marketplace limecrawl/social-data-skills
 ```
 
 Or copy a folder from `skills/` into your agent's skills directory.
